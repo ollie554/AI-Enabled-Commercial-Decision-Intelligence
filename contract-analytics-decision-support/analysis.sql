@@ -1,0 +1,1 @@
+SELECT segment, SUM(exposure) AS exposure, SUM(flag) AS flagged FROM records GROUP BY segment;

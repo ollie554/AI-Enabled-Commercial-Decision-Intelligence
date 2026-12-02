@@ -1,0 +1,1 @@
+SELECT quarter, SUM(amount) AS pipeline, SUM(weighted) AS forecast, SUM(actual) AS actual FROM records GROUP BY quarter;

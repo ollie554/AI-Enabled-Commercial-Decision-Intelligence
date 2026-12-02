@@ -1,0 +1,71 @@
+<!doctype html><meta charset="utf-8"><title>Contract analytics and AI decision support</title><style>body{font:16px system-ui;max-width:1100px;margin:40px auto;padding:20px;color:#17334a}img{width:100%}table{border-collapse:collapse;width:100%;margin:20px 0}td,th{padding:9px;border-bottom:1px solid #ddd;text-align:right}h2{margin-top:35px}</style><h1>Contract analytics and AI decision support</h1><p>Synthetic demonstration | GBP | Not actual company data</p><p>Holdout average precision: rules 1.000; isolation forest 0.952. Prefer the simpler exposure rule unless AI demonstrates incremental value. Route exceptions to a human reviewer; never issue credits automatically. Synthetic labels are generated from billing differences, making rules unusually strong; real data requires contract-effective dates, tolerances and independently adjudicated labels.</p><img src="dashboard.png" alt="Analytical dashboard"><h2>Recall By Review Budget</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>method</th>
+      <th>Isolation forest</th>
+      <th>Rules</th>
+    </tr>
+    <tr>
+      <th>budget</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>25</th>
+      <td>0.245</td>
+      <td>0.245</td>
+    </tr>
+    <tr>
+      <th>50</th>
+      <td>0.490</td>
+      <td>0.490</td>
+    </tr>
+    <tr>
+      <th>100</th>
+      <td>0.853</td>
+      <td>0.980</td>
+    </tr>
+    <tr>
+      <th>150</th>
+      <td>0.980</td>
+      <td>1.000</td>
+    </tr>
+  </tbody>
+</table><h2>Precision By Review Budget</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>method</th>
+      <th>Isolation forest</th>
+      <th>Rules</th>
+    </tr>
+    <tr>
+      <th>budget</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>25</th>
+      <td>1.000</td>
+      <td>1.00</td>
+    </tr>
+    <tr>
+      <th>50</th>
+      <td>1.000</td>
+      <td>1.00</td>
+    </tr>
+    <tr>
+      <th>100</th>
+      <td>0.870</td>
+      <td>1.00</td>
+    </tr>
+    <tr>
+      <th>150</th>
+      <td>0.667</td>
+      <td>0.68</td>
+    </tr>
+  </tbody>
+</table>

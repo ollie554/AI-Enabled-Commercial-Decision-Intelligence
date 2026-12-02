@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Commercial Pricing & Profitability Analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d772a1b6-89f7-4d49-88f8-98023e2f6685"
+  }
+}

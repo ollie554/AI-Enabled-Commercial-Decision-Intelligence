@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 50,
+            "y": 165.74014789770749
+          },
+          "nodeIndex": "Forecast Holdout",
+          "nodeLineageTag": "31247aa0-443b-4845-96eb-37cb2f14e24f",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 618.41040181545554,
+            "y": -50
+          },
+          "nodeIndex": "Opportunities",
+          "nodeLineageTag": "ca49f387-c075-4fc4-974c-383f811f132d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 334.20225510460892,
+            "y": 125.50798980944643
+          },
+          "nodeIndex": "Quarter",
+          "nodeLineageTag": "68cfbcfc-c0a7-4cf6-92f7-b4ec8e3a963d",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 902.62216291713628,
+            "y": -10.378697769097869
+          },
+          "nodeIndex": "Stage",
+          "nodeLineageTag": "a9be2a81-3f6c-445d-96d5-b9daf05d7e6f",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

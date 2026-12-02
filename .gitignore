@@ -1,0 +1,8 @@
+**/.pbi/
+**/__pycache__/
+.venv/
+
+/career/
+.env
+.env.*
+*.zip

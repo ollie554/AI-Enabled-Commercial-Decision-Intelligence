@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Contract Analytics & AI Decision Support"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b8ea2285-4887-4d7d-a4f0-62450522cd16"
+  }
+}

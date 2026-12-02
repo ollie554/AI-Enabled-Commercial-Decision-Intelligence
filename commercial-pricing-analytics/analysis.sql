@@ -1,0 +1,1 @@
+SELECT region, SUM(revenue) AS revenue, SUM(profit) AS profit, 100.0*SUM(profit)/SUM(revenue) AS margin_pct FROM records GROUP BY region;
